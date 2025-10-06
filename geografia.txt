@@ -1,0 +1,65 @@
+@Surowce mineralne Polski
+
+Surowce mineralne:
+▫️energetyczne:
+	-węgiel brunatny
+	-węgiel kamienny
+	-ropa naftowa
+	-gaz ziemny
+▫️metaliczne:
+	-rudy miedzi
+	-rudy żelaz
+	-rudy cynku i ołowiu
+	-srebro
+	-złoto
+▫️chemiczne:
+	-sól kamienna
+	-sole potasowe
+	-siarka
+	-fosforyt
+▫️skalne:
+	-piaski i żwiry
+	-gliny i iły
+	-wapienie i dolomity
+	-gips
+	-kreda
+	-marmury, granity
+
+Występowanie surowców w Polsce:
+-węgiel kamienny - Wyżyna Śląska, Sudety, Wyżyna Lubelska
+-węgiel brunatny - okolice Bełchatowa, Konina i Bogatyni, Pojezierze Wielkopolskie, Nizina Śląska
+-ropa naftowa - Pogórze Karpackie, okolice Kamienia Pomorskiego i Gorzowa Wielkopolskiego, szelf bałtycki na północ od Rozewia
+-gaz ziemny - Pojezierze Wielkopolskie, Nizina Południowowielkopolska, Pogórze Karpackie
+-rudy miedzi - Nizina Śląska, okolice Polkowic i Lublina
+-sól kamienna - Bochnia, Wieliczka, okolice Kłodawy i Inowrocławia
+
+Produkty z surowców mineralnych:
+-węgiel kamienny/brunatny - energia cieplna, energia elektryczna
+-ropa naftowa - benzyna, oleje, smary, asfalt
+-gaz ziemny - włókna sztuczne, amoniak, nawozy
+-ruda miedzi - przewody, kable, układy scalone
+-ruda cynku - wytapianie mosiądzu, pokrywanie żelaza w celach antykorozyjnych
+-ruda ołowiu - osłony kabli, płyty akumulatorowe
+-sól kamienna - soda, chlor, kwas solny
+-siarka - kwas siarkowy, zapałki
+-surowce mineralne - ceramika, cement
+
+@Ukształtowanie powierzchni Polski
+
+Zlodowacenia w Polsce:
+-południowopolskie (Sanu)
+-środkowopolskie (Odry)
+-północnopolskie (Wisły)
+
+Cechy ukształtowania Polski:
+-przewaga terenów nizinnych
+-nachylenie powierzchni w kierunku północno-zachodnim
+-pasowy układ rzeźby terenu
+
+Pasowy układ:
+-pas pobrzeży
+-pas pojezierzy
+-pas nizin
+-pas wyżyn
+-pas kotlin
+-pas gór (Sudety i Karpaty)
